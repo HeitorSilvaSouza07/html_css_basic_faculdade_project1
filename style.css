@@ -1,0 +1,183 @@
+    body{
+		background-color: rgb(255, 233, 205);
+        font-family:  'Poppins', sans-serif;;
+	}
+    .time_7{
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		margin-bottom: 150px;
+	}
+	.imagem_do_naruto{
+		border-radius: 1000px;
+
+	}
+	.personagens{
+		height: 60%;
+		width: 21%;
+		background-color: darkorange;
+		border-radius: 10px;
+		display: flex;
+	    flex-direction: column;
+     	align-items: center;
+        transition: 0.5s ease-in-out;
+	}
+
+    .personagens:hover{
+        transform: scale(1.1);
+        background-color: orange;
+    }
+	.vilafolha{
+		display: flex;
+		flex-direction: row;
+	}
+	.vilaareia{
+		display: flex;
+		flex-direction: row;
+	}
+	.vilanevoa{
+		display: flex;
+		flex-direction: row;
+	}
+	.vilanuvem{
+		display: flex;
+		flex-direction: row;
+	}
+	.vilapedra{
+		display: flex;
+		flex-direction: row;
+	}
+	.vilas{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+	.sakura{ 
+		width:200px;
+		height:300px;
+
+	}
+	.naruto{ 
+		width:370px;
+		height:300px;
+
+	}
+	.kakashi{ 
+		width:200px;
+		height:300px;
+
+	}
+	.sasuke{ 
+		width:200px;
+		height:300px;
+	}
+	
+	.historia{
+		height: auto;
+		width: 90%;
+	}
+	.zabuza{
+		height: 500px;
+		width: 700px;
+	}
+	.kaguya{
+		height: 400px;
+		width: 700px;
+	}
+	.caudas{
+		height: 400px;
+		width: 700px;
+	}
+	.batalhas_historia{
+		background-color: darkorange;
+		border-radius: 10px;
+		display: flex;
+  	    align-items: center;
+        width: 80%;
+	}
+    .resumoluta{
+        width: 50%;
+        margin-right: 5%;
+    }
+		.batalhas_10caudas{
+		background-color: darkorange;
+		border-radius: 10px;
+		display: flex;
+  	    align-items: center;
+        width: 80%;
+	}
+		.batalhas_kaguya{
+		background-color:darkorange;
+		border-radius: 10px;
+		display: flex;
+  	    align-items: center;
+        width: 80%;
+	}
+	.batalhas{
+		margin-bottom: 150px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+	}
+	.img_folha{
+		display: flex;
+		justify-content: center;
+	}
+	.folha{
+    	width: 800px;
+   		max-width: 90%;
+    	height: auto;
+	}
+	.img_areia{
+    	display: flex;
+    	justify-content: center;
+}
+	.areia{
+    	width: 800px;
+   		max-width: 90%;
+    	height: auto;
+}
+	.img_nevoa{
+    	display: flex;
+    	justify-content: center;
+}
+	.nevoa{
+    	width: 800px;
+   		max-width: 90%;
+    	height: auto;
+}
+	.img_nuvem{
+    	display: flex;
+    	justify-content: center;
+}
+	.nuvem{
+    	width: 800px;
+   		max-width: 90%;
+    	height: auto;
+}
+	.img_pedra{
+    	display: flex;
+    	justify-content: center;
+}
+	.pedra{
+    	width: 800px;
+   		max-width: 90%;
+    	height: auto;
+}
+	.img_mapa{
+    	display: flex;
+    	justify-content: center;
+}
+	.mapa{
+    	width: 1000px;
+   		max-width: 90%;
+    	height: auto;
+}
+	.img_historia{
+    	display: flex;
+    	justify-content: center;
+}
+.titulo{
+    margin-top: 3%;
+    margin-bottom: 3%;
+}
